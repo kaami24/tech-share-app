@@ -1,0 +1,18 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "React Hooksの完全理解",
+      "content": "## useStateとは\n状態を管理するためのHooksです。\n\n## useEffectとは\n副作用や外部APIとの通信に使用します。\n\n### 主な特徴\n- 状態管理ができる\n- APIからデータを取得できる\n- コンポーネントを再利用できる\n\n### コード例\n```jsx\nconst [count, setCount] = useState(0);\n```",
+      "author": "Tech Taro",
+      "createdAt": "2026-05-14"
+    },
+    {
+      "id": "2",
+      "title": "Tailwind CSSで爆速コーディング",
+      "content": "## Tailwind CSSとは\nクラス名を組み合わせてデザインを実装できるCSSフレームワークです。\n\n### メリット\n- デザインを効率的に実装できる\n- レスポンシブデザインに対応できる\n- CSSの記述量を減らせる\n\n### コード例\n```jsx\n<button className=\"bg-blue-500 text-white rounded p-2\">ボタン</button>\n```",
+      "author": "Front Engineer",
+      "createdAt": "2026-05-15"
+    }
+  ]
+}
