@@ -30,7 +30,7 @@ export default function Header() {
 
               {/* ログインユーザー */}
               <span className="rounded-full border border-pink-200 bg-pink-50 px-4 py-2 text-xs font-medium text-pink-800">
-                ♡ {user.name} さん
+                ♡ ようこそ、{user.name}さん
               </span>
 
               {/* 記事作成 */}

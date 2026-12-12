@@ -3,7 +3,7 @@
     {
       "id": "1",
       "title": "React Hooksの完全理解",
-      "content": "## useStateとは\n状態を管理するためのHooksです。\n\n## useEffectとは\n副作用や外部APIとの通信に使用します。\n\n### 主な特徴\n- 状態管理ができる\n- APIからデータを取得できる\n- コンポーネントを再利用できる\n\n### コード例\n```jsx\nconst [count, setCount] = useState(0);\n```",
+      "content": "## useStateとは\n状態を管理するためのHooksです。useStateは`react`パッケージからインポートして使用します。\n\n## useEffectとは\n副作用や外部APIとの通信に使用します。\n\n### 主な特徴\n- 状態管理ができる\n- APIからデータを取得できる\n- コンポーネントを再利用できる\n\n### コード例\n```jsx\nconst [count, setCount] = useState(0);\n```",
       "author": "Tech Taro",
       "createdAt": "2026-05-14"
     },
