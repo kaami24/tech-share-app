@@ -1,16 +1,253 @@
-# React + Vite
+# 🩷 TechShare
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Rose Luxury × Angel Heart
 
-Currently, two official plugins are available:
+**学びをつなぐ、未来を彩る。**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Learn. Share. Grow.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌸 1. アプリの概要
 
-## Expanding the ESLint configuration
+TechShareは、プログラミングやITに関する知識を
+記事として記録・共有できる技術ナレッジ共有Webアプリです。
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+職業訓練校の定期考査作品として制作しました。
+
+学習した内容を記録するだけでなく、
+自分の知識が誰かの学びにつながるような
+アプリを目指しました。
+
+技術系のアプリでも、親しみやすく、
+楽しく利用できるデザインを意識しています。
+
+### 主な機能
+
+- 記事一覧の表示
+- 記事詳細・Markdown表示
+- 記事の新規作成
+- 記事の編集
+- 記事の削除・削除確認
+- ログイン・ログアウト
+- 投稿者本人に限定した画面上の編集・削除制御
+- タイトル・本文のリアルタイム検索
+- Markdownのリアルタイムプレビュー
+- レスポンシブデザイン
+
+---
+
+## 💻 2. 技術スタックと選んだ理由
+
+| 使用技術 | 採用理由 |
+| --- | --- |
+| React | コンポーネント単位で画面を管理するため |
+| JavaScript | 動的な画面表示やユーザー操作を実装するため |
+| Vite | 効率的な開発とビルドを行うため |
+| Tailwind CSS | デザインの統一とレスポンシブ対応を行うため |
+| React Router | ページ間の画面遷移を管理するため |
+| React Markdown | 記事本文とプレビューをMarkdown形式で表示するため |
+| Context API | ログイン状態をアプリ全体で共有するため |
+| Custom Hooks | 検索処理を分離し、コードを整理するため |
+| JSON Server | REST APIを利用したデータ管理を学習するため |
+| Git / GitHub | ソースコードと変更履歴を管理するため |
+| Render | バックエンドを公開するため |
+| Vercel | フロントエンドを公開するため |
+
+### システム構成
+
+- フロントエンド：React / Vercel
+- バックエンド：JSON Server / Render
+- データ管理：db.json
+- バージョン管理：Git / GitHub
+
+フロントエンドとバックエンドは、
+REST APIを通じてデータの取得・追加・更新・削除を行います。
+
+---
+
+## 🪽 3. 工夫した点・難しかった点
+
+### オリジナルデザイン
+
+「Rose Luxury × Angel Heart」をデザインコンセプトに、
+ピンク、ローズカラー、シャンパンゴールドを組み合わせました。
+
+天使の羽とハートをモチーフにしたロゴや、
+丸みのあるカード、グラデーションを取り入れ、
+華やかさと使いやすさの両立を目指しました。
+
+### レスポンシブデザイン
+
+パソコンだけでなく、スマートフォンや
+タブレットでも利用できるように設計しました。
+
+ブラウザの開発者ツールで表示を確認し、
+実際にiPhoneから公開URLにアクセスできることも確認しました。
+
+### コンポーネントの共通化
+
+Atomic Designの考え方を取り入れ、
+ボタンや検索欄、記事カード、ヘッダーなどを
+コンポーネントとして分離しました。
+
+共通部品を再利用することで、
+デザインの統一と保守性の向上を図りました。
+
+### 状態管理と操作制御
+
+Context APIを使用してログイン状態を共有し、
+画面上で投稿者本人だけが記事を編集・削除できる
+仕組みを実装しました。
+
+記事の更新時には作成日を変更しないようにし、
+削除時には確認ダイアログを表示しています。
+
+### 検索機能
+
+カスタムフックとuseMemoを使用し、
+タイトルと本文を対象とした検索機能を実装しました。
+
+大文字・小文字を区別せず検索でき、
+該当する記事がない場合の表示も工夫しました。
+
+### 難しかった点
+
+コンポーネントを分割しながら、
+既存の機能やデザインを維持することに苦労しました。
+
+また、ローカル環境と公開環境では
+APIの接続先が異なるため、
+環境変数を使用して接続先を管理しました。
+
+Vercelではルーティング設定を追加し、
+記事詳細ページを再読み込みしても
+正常に表示されるようにしました。
+
+一つずつ動作を確認しながら、
+ローカル環境と公開環境の両方でテストを行いました。
+
+### 生成AIの活用
+
+生成AIを開発支援ツールとして活用しました。
+
+実装したい機能、デザイン、制約条件などを伝え、
+提案されたコードの内容や動作を確認しながら
+制作を進めました。
+
+エラーが発生した際には原因や修正方法を確認し、
+段階的に問題を解決しました。
+
+---
+
+## 🌐 4. 公開URL
+
+### Demo Site
+
+https://tech-share-app-lake.vercel.app
+
+### Backend API
+
+https://tech-share-api-8jyo.onrender.com
+
+### Articles API
+
+https://tech-share-api-8jyo.onrender.com/articles
+
+### GitHub Repository
+
+https://github.com/kaami24/tech-share-app
+
+### 利用上の注意
+
+本アプリは学習・ポートフォリオ用のWebアプリです。
+
+ログイン機能は簡易的なデモ仕様であり、
+サーバー側での本格的な認証・認可は実装していません。
+
+個人情報や機密情報は登録しないでください。
+
+Renderの無料プランを使用しているため、
+初回アクセス時に読み込みに時間がかかる場合があります。
+
+また、サーバーの再起動や再デプロイによって
+投稿データが初期状態に戻る場合があります。
+
+---
+
+## ⚙️ 5. ローカルでの起動手順
+
+### 必要な環境
+
+- Node.js（Viteがサポートするバージョン）
+- npm
+- Git
+
+### ① リポジトリを取得
+
+```bash
+git clone https://github.com/kaami24/tech-share-app.git
+cd tech-share-app
+```
+
+### ② パッケージをインストール
+
+```bash
+npm ci
+```
+
+### ③ 環境変数を設定
+
+プロジェクト直下に.envファイルを作成し、
+以下を記述します。
+
+```env
+VITE_API_URL=http://localhost:3000
+```
+
+### ④ バックエンドを起動
+
+```bash
+npm run server
+```
+
+### ⑤ フロントエンドを起動
+
+別のターミナルを開いて、以下を実行します。
+
+```bash
+npm run dev
+```
+
+### ⑥ ブラウザでアクセス
+
+http://localhost:5173
+
+### ビルド方法
+
+```bash
+npm run build
+```
+
+---
+
+## 🌱 今後の展望
+
+- 本格的なユーザー認証機能
+- データベースによる永続的なデータ保存
+- 記事のカテゴリー・タグ管理
+- お気に入り機能
+- ダークモード
+- ユーザープロフィール
+- 画像アップロード機能
+
+今後も学習を続け、より実用的で
+使いやすいWebアプリの開発につなげていきたいです。
+
+---
+
+### 🩷 TechShare
+
+**学びをつなぐ、未来を彩る。**
+
+Learn. Share. Grow.
